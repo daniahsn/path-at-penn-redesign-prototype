@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Path@Penn Redesign Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">
+        <img src="assets/text-cropped.png" alt="Penn Logo" class="penn-logo" />
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- Search bar -->
+      <div class="search">
+        <input type="text" placeholder="CIS 5..." />
+        <div class="search-icon">🔍</div>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <label class="filter-checkbox">
+          <input type="checkbox" />
+          <span>Open Only</span>
+        </label>
+        <label class="filter-checkbox">
+          <input type="checkbox" />
+          <span>No Conflicts</span>
+        </label>
+        <a href="#" class="advanced-filters">Advanced Filters ▸</a>
+      </div>
+
+      <!-- Course Results -->
+      <div class="results">
+        <!-- CIS 5000 -->
+        <div class="course-card">
+          <div class="course-header">
+            <div class="course-info">
+              <h3 class="course-title"><span class="search-highlight">CIS 5</span>000: Software Foundations</h3>
+              <p class="course-schedule">TR 10:15-11:44 | A. De</p>
+            </div>
+            <div class="course-status">
+              <span class="status-pill status-open">Open</span>
+              <a href="#" class="action-link">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CIS 5020 -->
+        <div class="course-card">
+          <div class="course-header">
+            <div class="course-info">
+              <h3 class="course-title"><span class="search-highlight">CIS 5</span>020: Machine Learning</h3>
+              <p class="course-schedule">MW 2:00-3:29 | R. Wu</p>
+            </div>
+            <div class="course-status">
+              <span class="status-pill status-restricted">Restricted</span>
+              <a href="#" class="action-link">Request Permission</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CIS 5030 -->
+        <div class="course-card">
+          <div class="course-header">
+            <div class="course-info">
+              <h3 class="course-title"><span class="search-highlight">CIS 5</span>030: Artificial Intelligence</h3>
+              <p class="course-schedule">TR 8:00-9:29 | L. Scott</p>
+            </div>
+            <div class="course-status">
+              <span class="status-pill status-full">Full</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CIS 5500 -->
+        <div class="course-card">
+          <div class="course-header">
+            <div class="course-info">
+              <h3 class="course-title"><span class="search-highlight">CIS 5</span>500: Database Systems</h3>
+              <p class="course-schedule">TR 10:15-11:44 | R. Gandhi</p>
+            </div>
+            <div class="course-status">
+              <span class="status-pill status-open">Open</span>
+              <a href="#" class="action-link">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CIS 5540 - Expanded -->
+        <div class="course-card expanded">
+          <div class="course-header">
+            <div class="course-info">
+              <h3 class="course-title"><span class="search-highlight">CIS 5</span>540: Complexity Theory</h3>
+              <p class="course-description">3 lectures, 12 recitations</p>
+            </div>
+            <div class="course-status">
+              <span class="status-pill status-varies">Varies</span>
+              <a href="#" class="action-link">View Sections</a>
+            </div>
+          </div>
+          
+          <!-- Expanded sections -->
+          <div class="course-sections">
+            <div class="section-item">
+              <label class="section-checkbox">
+                <input type="checkbox" />
+                <span>Lec 001 | TR 10:15-11:44 | Dr. Lee</span>
+              </label>
+              <span class="status-pill status-open">Open</span>
+            </div>
+            <div class="section-item">
+              <label class="section-checkbox">
+                <input type="checkbox" />
+                <span>Lec 002 | MW 1:30-2:59 | Dr. Wu</span>
+              </label>
+              <span class="status-pill status-open">Open</span>
+            </div>
+            <div class="section-item">
+              <label class="section-checkbox">
+                <input type="checkbox" disabled />
+                <span>Lec 003 | F 3:00-5:00 | Dr. Smith</span>
+              </label>
+              <span class="status-pill status-full">Full</span>
+            </div>
+            <a href="#" class="show-more">Show More ▸</a>
+          </div>
+        </div>
+
+        <!-- CIS 5190 - With Conflict -->
+        <div class="course-card">
+          <div class="course-header">
+            <div class="course-info">
+              <h3 class="course-title"><span class="search-highlight">CIS 5</span>190: Applied Machine Learning</h3>
+              <p class="course-schedule">MW 2:00-3:29 | C. Bursh</p>
+            </div>
+            <div class="course-status">
+              <span class="status-pill status-open">Open</span>
+            </div>
+          </div>
+          <div class="course-conflict">
+            <div class="conflict-info">
+              <span class="conflict-text">Conflicts</span>
+              <span class="conflict-details">with CIS 1600 Tue 1:30</span>
+            </div>
+            <a href="#" class="action-link">Swap Course</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-summary">
+        <span class="summary-text">3 courses selected: <span class="ready">2 Ready</span> & <span class="pending">1 Pending</span></span>
+        <a href="#" class="view-cart">View Cart ▸</a>
+      </div>
+      <button class="btn-primary">Submit Registration</button>
+    </footer>
+  </div>
+</body>
+</html>
